@@ -16,8 +16,8 @@ groups:
   emotes:
   - SabaPing
   - SlowPoke
-  - MonkaChiken
-  - BSUL
+  - BirbParty
+  - Durka
   - ANYA
   - bufaRage
   - bufaDumb
@@ -40,8 +40,8 @@ groups:
   - HACKERMANS
   - bufaSm
   - 5Head
-  - Sherlock
-  - Kojimaptyp
+  - GIGACHAD
+  - KOJINEMA
   special:
     '0': bufaPressF drhx.ru/iq0
     '69': BSUHey
@@ -62,12 +62,11 @@ groups:
   - TaBeRu
   - KonCha
   - HungryPaimon
-  - Paimon
   - bufaSugoi
   - TehePelo
   - AYAYA
   special:
-    '69': RiasSenpai
+    '69': BSUHey
     '150': AYAYA AYAYA AYAYA
 - name: ANYA
   weight: 10
@@ -77,12 +76,8 @@ groups:
   emotes:
   - bufaRRage
   - Nervous
-  - BSEpt
-  - bufaUL
-  - BSNONO
   - WTFFF
   - Tastge
-  - BSUSHO
   - ANYA
   special:
     '0': NoWay
@@ -96,7 +91,6 @@ groups:
   emotes:
   - CatEyes
   - MYAAA
-  - Catge
   - catNom
   - CatoPog
   - pauseCat
@@ -112,12 +106,12 @@ groups:
     delta: 'у вас {value} бип{value#ка,ки,ок} ({delta}) {emote}'
   emotes:
   - SlowPoke
-  - ppBounce
+  # - ppBounce
   - peepoThink
-  - ppCircle
+  # - ppCircle
   - pauseCat
-  - ppHop
+  # - ppHop
   - UHMMM
   - ANYA
-  special:
-    '150': ppHop ppCircle ppBounce
+  special: {}
+    # '150': ppHop ppCircle ppBounce
