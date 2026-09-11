@@ -246,7 +246,7 @@ const FIXED_ANSWERS = {
         'пашив YEPPERS',
         'мелюзина NOPERS',
     ]),
-    '^oratrice': () => 'Jammies Mecanique BSUJam d\'Analyse kiryuJAM Cardinale OUIP',
+    '^oratrice': () => 'Jammies Mecanique BirbParty d\'Analyse kiryuJAM Cardinale OUIP',
 
     '^omae wa mou shindeiru': () => 'nani?! BSURage',
     '^osmanthus': () => '...wine tastes the same as I remember KEKLEO',
