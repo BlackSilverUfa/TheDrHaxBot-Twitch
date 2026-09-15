@@ -305,8 +305,20 @@ function last(array) { // yes
     return array[array.length - 1];
 }
 
-const ptime = (t) => {
+const ptime = (t, end=false) => {
     let sign = 1;
+
+    const groups = t.match(/^(-?[0-9:]+)(([~\+])(-?[0-9:]+))?$/);
+
+    switch (groups[3]) {
+        case '~':
+            return ptime(groups[end ? 4 : 1]);
+        
+        case '+':
+            return ptime(groups[1]) + (end ? ptime(groups[4]) : 0);
+    }
+
+    t = groups[1];
 
     if (t[0] === '-') {
         sign = -1;
