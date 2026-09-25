@@ -16,6 +16,8 @@ function mulberry32(a) {
     }
 }
 
+const { md5 } = MD5; // = require('js-md5');
+
 const random = mulberry32(+new Date());
 // const random = Math.random;
 
@@ -408,6 +410,7 @@ const parseEmotes = (text, manualRanges = []) => {
 
 flow.set('func', {
     amongo,
+    md5,
     random,
     throttle,
 
